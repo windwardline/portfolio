@@ -18,6 +18,7 @@ index.html               structure and content
 style.css                the visual system
 script.js                the lamp (light / dark / system), course-line draw, waypoint reveal
 assets/                  portrait, link-preview card, README hero
+docs/og-image.html       source for the link-preview card (render command inside; not deployed)
 vercel.json              security headers and caching
 scripts/check-links.mjs  anchor and asset integrity check, run in CI
 .github/workflows/ci.yml markup validation and parse checks

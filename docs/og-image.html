@@ -1,0 +1,40 @@
+<!doctype html>
+<!-- Source for assets/og.png (1200x630). Re-render after any change to the title block's facts:
+     "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless --hide-scrollbars \
+       --force-device-scale-factor=1 --window-size=1200,630 --virtual-time-budget=8000 \
+       --screenshot=assets/og.png "file://$PWD/docs/og-image.html"
+     The facts here must match the title block in index.html (Scale, Datum) and the live domain. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,900;1,9..144,400&family=Public+Sans:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=block" rel="stylesheet">
+<style>
+  :root { --paper:#FBF6EC; --ink:#14303F; --ink-soft:#4A6272; --ink-faint:#5C7080; --magenta:#C4106B; --rule:#C3B896; --grid:rgba(20,48,63,0.055); }
+  html, body { margin:0; width:1200px; height:630px; overflow:hidden; }
+  body { background:var(--paper);
+    background-image: linear-gradient(var(--grid) 1px, transparent 1px), linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+    background-size: 48px 48px; color:var(--ink); font-family:"Public Sans", sans-serif; position:relative; }
+  .rule-top { position:absolute; left:72px; right:72px; top:62px; border-top:2px solid var(--ink); }
+  .auth { position:absolute; left:72px; top:88px; font:400 17px "IBM Plex Mono", monospace; letter-spacing:0.2em; text-transform:uppercase; color:var(--ink-soft); }
+  h1 { position:absolute; left:68px; top:128px; margin:0; font-family:"Fraunces", serif; font-weight:900; font-size:128px; line-height:1; letter-spacing:-0.035em; font-variation-settings:"opsz" 144; }
+  .sub { position:absolute; left:72px; top:282px; display:flex; align-items:center; gap:16px; font-family:"Fraunces", serif; font-style:italic; font-size:42px; color:var(--ink-soft); }
+  .sub i { width:14px; height:14px; border-radius:50%; background:var(--magenta); display:inline-block; }
+  .rule-mid { position:absolute; left:72px; right:72px; top:360px; border-top:2px solid rgba(195,184,150,0.55); }
+  .meta { position:absolute; left:72px; right:72px; top:518px; display:grid; grid-template-columns: 345px 296px 1fr; }
+  .meta dt { font:400 15px "IBM Plex Mono", monospace; letter-spacing:0.16em; text-transform:uppercase; color:var(--ink-faint); }
+  .meta dd { margin:8px 0 0; font-size:22px; color:var(--ink); }
+</style>
+</head>
+<body>
+  <div class="rule-top"></div>
+  <div class="auth">Windward Line · Sheet 1 of 1</div>
+  <h1>Michael Peacock</h1>
+  <div class="sub"><i></i>Design Engineer</div>
+  <div class="rule-mid"></div>
+  <dl class="meta">
+    <div><dt>Scale</dt><dd>Five projects, May–Jul 2026</dd></div>
+    <div><dt>Datum</dt><dd>Everything here is live</dd></div>
+    <div><dt>Fix</dt><dd>michaelpeacock.dev</dd></div>
+  </dl>
+</body>
+</html>
